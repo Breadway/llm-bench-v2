@@ -423,3 +423,9 @@ never ran), with the `bench score` command that fixes it.
 5. For a bug-fix task, ship a compiling partial implementation, add `kind = "bugfix"`, and state
    the regression contract in `TASK.md`. `bench verify` requires it to earn partial credit and
    fail in both suites before the agent changes it.
+
+## License
+
+The project is licensed under the MIT License; see [LICENSE](LICENSE).
+
+Third-party components and their licences are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
